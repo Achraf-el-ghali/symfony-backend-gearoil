@@ -24,9 +24,18 @@ return [
                         .'|validation_errors/([^/]++)(?'
                             .'|(*:257)'
                         .')'
+                        .'|products(?'
+                            .'|/([^/\\.]++)(?:\\.([^/]++))?(*:303)'
+                            .'|(?:\\.([^/]++))?(?'
+                                .'|(*:329)'
+                            .')'
+                            .'|/([^/\\.]++)(?:\\.([^/]++))?(?'
+                                .'|(*:367)'
+                            .')'
+                        .')'
                     .')'
                 .')'
-                .'|/_error/(\\d+)(?:\\.([^/]++))?(*:296)'
+                .'|/_error/(\\d+)(?:\\.([^/]++))?(*:407)'
             .')/?$}sDu',
     ],
     [ // $dynamicRoutes
@@ -42,7 +51,16 @@ return [
             [['_route' => '_api_validation_errors_jsonapi', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => null, '_api_resource_class' => 'ApiPlatform\\Validator\\Exception\\ValidationException', '_api_operation_name' => '_api_validation_errors_jsonapi', '_format' => null], ['id'], ['GET' => 0], null, false, true, null],
             [['_route' => '_api_validation_errors_xml', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => null, '_api_resource_class' => 'ApiPlatform\\Validator\\Exception\\ValidationException', '_api_operation_name' => '_api_validation_errors_xml', '_format' => null], ['id'], ['GET' => 0], null, false, true, null],
         ],
-        296 => [
+        303 => [[['_route' => '_api_/products/{id}{._format}_get', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Document\\Product', '_api_operation_name' => '_api_/products/{id}{._format}_get', '_format' => null], ['id', '_format'], ['GET' => 0], null, false, true, null]],
+        329 => [
+            [['_route' => '_api_/products{._format}_get_collection', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Document\\Product', '_api_operation_name' => '_api_/products{._format}_get_collection', '_format' => null], ['_format'], ['GET' => 0], null, false, true, null],
+            [['_route' => '_api_/products{._format}_post', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Document\\Product', '_api_operation_name' => '_api_/products{._format}_post', '_format' => null], ['_format'], ['POST' => 0], null, false, true, null],
+        ],
+        367 => [
+            [['_route' => '_api_/products/{id}{._format}_patch', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Document\\Product', '_api_operation_name' => '_api_/products/{id}{._format}_patch', '_format' => null], ['id', '_format'], ['PATCH' => 0], null, false, true, null],
+            [['_route' => '_api_/products/{id}{._format}_delete', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Document\\Product', '_api_operation_name' => '_api_/products/{id}{._format}_delete', '_format' => null], ['id', '_format'], ['DELETE' => 0], null, false, true, null],
+        ],
+        407 => [
             [['_route' => '_preview_error', '_controller' => 'error_controller::preview', '_format' => 'html'], ['code', '_format'], null, null, false, true, null],
             [null, null, null, null, false, false, 0],
         ],

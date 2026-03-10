@@ -288,6 +288,7 @@
     <parameter key="api_platform.class_name_resources" type="collection">
       <parameter>ApiPlatform\State\ApiResource\Error</parameter>
       <parameter>ApiPlatform\Validator\Exception\ValidationException</parameter>
+      <parameter>App\Document\Product</parameter>
     </parameter>
     <parameter key="api_platform.oauth.enabled">false</parameter>
     <parameter key="api_platform.oauth.clientId"/>
@@ -358,6 +359,11 @@
     <service id="kernel" class="App\Kernel" public="true" synthetic="true" autoconfigure="true">
       <tag name="controller.service_arguments"/>
       <tag name="routing.route_loader"/>
+    </service>
+    <service id="App\Document\Product" class="App\Document\Product" autowire="true" autoconfigure="true">
+      <tag name="api_platform.resource"/>
+      <tag name="container.excluded" source="by #[ApiResource] attribute"/>
+      <tag name="container.excluded" source="with #[Doctrine\ODM\MongoDB\Mapping\Annotations\Document] attribute"/>
     </service>
     <service id="controller_resolver" class="Symfony\Bundle\FrameworkBundle\Controller\ControllerResolver">
       <tag name="monolog.logger" channel="request"/>
@@ -5181,6 +5187,8 @@
       <tag name="validator.constraint_validator"/>
       <argument type="service" id="twig"/>
     </service>
+    <service id=".instanceof.App\Document\Product.0.App\Document\Product" class="App\Document\Product" autowire="true" abstract="true"/>
+    <service id=".abstract.instanceof.App\Document\Product" class="App\Document\Product" autowire="true" autoconfigure="true" abstract="true"/>
     <service id=".service_locator.ryAvHi4" class="Symfony\Component\DependencyInjection\ServiceLocator">
       <tag name="container.service_locator"/>
       <argument type="collection">
