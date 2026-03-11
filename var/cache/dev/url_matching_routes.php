@@ -33,9 +33,29 @@ return [
                                 .'|(*:367)'
                             .')'
                         .')'
+                        .'|s(?'
+                            .'|tocks(?'
+                                .'|/([^/\\.]++)(?:\\.([^/]++))?(*:415)'
+                                .'|(?:\\.([^/]++))?(?'
+                                    .'|(*:441)'
+                                .')'
+                                .'|/([^/\\.]++)(?:\\.([^/]++))?(?'
+                                    .'|(*:479)'
+                                .')'
+                            .')'
+                            .'|uppliers(?'
+                                .'|/([^/\\.]++)(?:\\.([^/]++))?(*:526)'
+                                .'|(?:\\.([^/]++))?(?'
+                                    .'|(*:552)'
+                                .')'
+                                .'|/([^/\\.]++)(?:\\.([^/]++))?(?'
+                                    .'|(*:590)'
+                                .')'
+                            .')'
+                        .')'
                     .')'
                 .')'
-                .'|/_error/(\\d+)(?:\\.([^/]++))?(*:407)'
+                .'|/_error/(\\d+)(?:\\.([^/]++))?(*:631)'
             .')/?$}sDu',
     ],
     [ // $dynamicRoutes
@@ -60,7 +80,25 @@ return [
             [['_route' => '_api_/products/{id}{._format}_patch', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Document\\Product', '_api_operation_name' => '_api_/products/{id}{._format}_patch', '_format' => null], ['id', '_format'], ['PATCH' => 0], null, false, true, null],
             [['_route' => '_api_/products/{id}{._format}_delete', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Document\\Product', '_api_operation_name' => '_api_/products/{id}{._format}_delete', '_format' => null], ['id', '_format'], ['DELETE' => 0], null, false, true, null],
         ],
-        407 => [
+        415 => [[['_route' => '_api_/stocks/{id}{._format}_get', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Document\\Stock', '_api_operation_name' => '_api_/stocks/{id}{._format}_get', '_format' => null], ['id', '_format'], ['GET' => 0], null, false, true, null]],
+        441 => [
+            [['_route' => '_api_/stocks{._format}_get_collection', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Document\\Stock', '_api_operation_name' => '_api_/stocks{._format}_get_collection', '_format' => null], ['_format'], ['GET' => 0], null, false, true, null],
+            [['_route' => '_api_/stocks{._format}_post', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Document\\Stock', '_api_operation_name' => '_api_/stocks{._format}_post', '_format' => null], ['_format'], ['POST' => 0], null, false, true, null],
+        ],
+        479 => [
+            [['_route' => '_api_/stocks/{id}{._format}_patch', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Document\\Stock', '_api_operation_name' => '_api_/stocks/{id}{._format}_patch', '_format' => null], ['id', '_format'], ['PATCH' => 0], null, false, true, null],
+            [['_route' => '_api_/stocks/{id}{._format}_delete', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Document\\Stock', '_api_operation_name' => '_api_/stocks/{id}{._format}_delete', '_format' => null], ['id', '_format'], ['DELETE' => 0], null, false, true, null],
+        ],
+        526 => [[['_route' => '_api_/suppliers/{id}{._format}_get', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Document\\Supplier', '_api_operation_name' => '_api_/suppliers/{id}{._format}_get', '_format' => null], ['id', '_format'], ['GET' => 0], null, false, true, null]],
+        552 => [
+            [['_route' => '_api_/suppliers{._format}_get_collection', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Document\\Supplier', '_api_operation_name' => '_api_/suppliers{._format}_get_collection', '_format' => null], ['_format'], ['GET' => 0], null, false, true, null],
+            [['_route' => '_api_/suppliers{._format}_post', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Document\\Supplier', '_api_operation_name' => '_api_/suppliers{._format}_post', '_format' => null], ['_format'], ['POST' => 0], null, false, true, null],
+        ],
+        590 => [
+            [['_route' => '_api_/suppliers/{id}{._format}_patch', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Document\\Supplier', '_api_operation_name' => '_api_/suppliers/{id}{._format}_patch', '_format' => null], ['id', '_format'], ['PATCH' => 0], null, false, true, null],
+            [['_route' => '_api_/suppliers/{id}{._format}_delete', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Document\\Supplier', '_api_operation_name' => '_api_/suppliers/{id}{._format}_delete', '_format' => null], ['id', '_format'], ['DELETE' => 0], null, false, true, null],
+        ],
+        631 => [
             [['_route' => '_preview_error', '_controller' => 'error_controller::preview', '_format' => 'html'], ['code', '_format'], null, null, false, true, null],
             [null, null, null, null, false, false, 0],
         ],

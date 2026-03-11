@@ -369,3 +369,20 @@
 2026/03/10 21:11:48 [error] 20#20: *50 open() "/var/www/html/public/bundles/apiplatform/swagger-ui/swagger-ui-standalone-preset.js" failed (2: No such file or directory), client: 172.18.0.1, server: tyre-services.com.fr.local, request: "GET /bundles/apiplatform/swagger-ui/swagger-ui-standalone-preset.js HTTP/1.1", host: "localhost", referrer: "http://localhost/api"
 2026/03/10 21:11:48 [error] 19#19: *51 open() "/var/www/html/public/bundles/apiplatform/init-swagger-ui.js" failed (2: No such file or directory), client: 172.18.0.1, server: tyre-services.com.fr.local, request: "GET /bundles/apiplatform/init-swagger-ui.js HTTP/1.1", host: "localhost", referrer: "http://localhost/api"
 2026/03/10 21:11:48 [error] 20#20: *48 open() "/var/www/html/public/bundles/apiplatform/init-common-ui.js" failed (2: No such file or directory), client: 172.18.0.1, server: tyre-services.com.fr.local, request: "GET /bundles/apiplatform/init-common-ui.js HTTP/1.1", host: "localhost", referrer: "http://localhost/api"
+2026/03/11 00:03:15 [emerg] 1#1: host not found in upstream "php" in /etc/nginx/conf.d/nginx.conf:46
+2026/03/11 00:03:25 [emerg] 1#1: host not found in upstream "php" in /etc/nginx/conf.d/nginx.conf:46
+2026/03/11 00:03:33 [emerg] 1#1: host not found in upstream "php" in /etc/nginx/conf.d/nginx.conf:46
+2026/03/11 02:48:05 [notice] 1#1: using the "epoll" event method
+2026/03/11 02:48:05 [notice] 1#1: nginx/1.29.5
+2026/03/11 02:48:05 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+2026/03/11 02:48:05 [notice] 1#1: OS: Linux 6.6.87.2-microsoft-standard-WSL2
+2026/03/11 02:48:05 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2026/03/11 02:48:05 [notice] 1#1: start worker processes
+2026/03/11 02:48:05 [notice] 1#1: start worker process 20
+2026/03/11 02:48:05 [notice] 1#1: start worker process 21
+2026/03/11 02:48:05 [notice] 1#1: start worker process 22
+2026/03/11 02:48:05 [notice] 1#1: start worker process 23
+2026/03/11 02:48:05 [notice] 1#1: start worker process 24
+2026/03/11 02:48:05 [notice] 1#1: start worker process 25
+2026/03/11 02:48:05 [notice] 1#1: start worker process 26
+2026/03/11 02:48:05 [notice] 1#1: start worker process 27
