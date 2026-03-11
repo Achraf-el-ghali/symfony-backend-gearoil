@@ -289,6 +289,8 @@
       <parameter>ApiPlatform\State\ApiResource\Error</parameter>
       <parameter>ApiPlatform\Validator\Exception\ValidationException</parameter>
       <parameter>App\Document\Product</parameter>
+      <parameter>App\Document\Stock</parameter>
+      <parameter>App\Document\Supplier</parameter>
     </parameter>
     <parameter key="api_platform.oauth.enabled">false</parameter>
     <parameter key="api_platform.oauth.clientId"/>
@@ -361,6 +363,16 @@
       <tag name="routing.route_loader"/>
     </service>
     <service id="App\Document\Product" class="App\Document\Product" autowire="true" autoconfigure="true">
+      <tag name="api_platform.resource"/>
+      <tag name="container.excluded" source="by #[ApiResource] attribute"/>
+      <tag name="container.excluded" source="with #[Doctrine\ODM\MongoDB\Mapping\Annotations\Document] attribute"/>
+    </service>
+    <service id="App\Document\Stock" class="App\Document\Stock" autowire="true" autoconfigure="true">
+      <tag name="api_platform.resource"/>
+      <tag name="container.excluded" source="by #[ApiResource] attribute"/>
+      <tag name="container.excluded" source="with #[Doctrine\ODM\MongoDB\Mapping\Annotations\Document] attribute"/>
+    </service>
+    <service id="App\Document\Supplier" class="App\Document\Supplier" autowire="true" autoconfigure="true">
       <tag name="api_platform.resource"/>
       <tag name="container.excluded" source="by #[ApiResource] attribute"/>
       <tag name="container.excluded" source="with #[Doctrine\ODM\MongoDB\Mapping\Annotations\Document] attribute"/>
@@ -5189,6 +5201,10 @@
     </service>
     <service id=".instanceof.App\Document\Product.0.App\Document\Product" class="App\Document\Product" autowire="true" abstract="true"/>
     <service id=".abstract.instanceof.App\Document\Product" class="App\Document\Product" autowire="true" autoconfigure="true" abstract="true"/>
+    <service id=".instanceof.App\Document\Stock.0.App\Document\Stock" class="App\Document\Stock" autowire="true" abstract="true"/>
+    <service id=".abstract.instanceof.App\Document\Stock" class="App\Document\Stock" autowire="true" autoconfigure="true" abstract="true"/>
+    <service id=".instanceof.App\Document\Supplier.0.App\Document\Supplier" class="App\Document\Supplier" autowire="true" abstract="true"/>
+    <service id=".abstract.instanceof.App\Document\Supplier" class="App\Document\Supplier" autowire="true" autoconfigure="true" abstract="true"/>
     <service id=".service_locator.ryAvHi4" class="Symfony\Component\DependencyInjection\ServiceLocator">
       <tag name="container.service_locator"/>
       <argument type="collection">
