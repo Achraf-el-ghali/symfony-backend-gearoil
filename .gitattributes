@@ -1,0 +1,42 @@
+# Auto detect text files and normalize line endings
+
+* text=auto
+
+# Force LF for files that must stay Unix style
+
+*.php text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.scss text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.xml text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+*.twig text eol=lf
+
+# Windows-specific scripts
+
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary files (do not modify)
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.gz binary
+*.phar binary
+*.ttf binary
+*.woff binary
+*.woff2 binary
+
+# Keep Git from trying to diff compiled assets
+
+*.min.js -diff
+*.min.css -diff
