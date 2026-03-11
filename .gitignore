@@ -1,4 +1,7 @@
-
+/.idea/
+/.vscode/
+/.idea/
+/.vs/
 ###> symfony/framework-bundle ###
 /.env.local
 /.env.local.php
@@ -8,3 +11,4 @@
 /vendor/
 /public/bundles/
 ###< symfony/framework-bundle ###
+*.log
